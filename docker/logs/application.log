@@ -1,0 +1,204 @@
+2026-05-31 21:00:30 [main] INFO  c.i.assessment.AssessmentApplication - Starting AssessmentApplication v1.0.0 using Java 21.0.11 with PID 1 (/app/app.jar started by root in /app)
+2026-05-31 21:00:30 [main] DEBUG c.i.assessment.AssessmentApplication - Running with Spring Boot v3.5.14, Spring v6.2.18
+2026-05-31 21:00:30 [main] INFO  c.i.assessment.AssessmentApplication - The following 1 profile is active: "docker"
+2026-05-31 21:00:31 [main] DEBUG c.i.a.filter.VerificationIdFilter - Filter 'verificationIdFilter' configured for use
+2026-05-31 21:11:35 [main] INFO  c.i.assessment.AssessmentApplication - Starting AssessmentApplication v1.0.0 using Java 21.0.11 with PID 1 (/app/app.jar started by root in /app)
+2026-05-31 21:11:35 [main] DEBUG c.i.assessment.AssessmentApplication - Running with Spring Boot v3.5.14, Spring v6.2.18
+2026-05-31 21:11:35 [main] INFO  c.i.assessment.AssessmentApplication - The following 1 profile is active: "docker"
+2026-05-31 21:11:36 [main] DEBUG c.i.a.filter.VerificationIdFilter - Filter 'verificationIdFilter' configured for use
+2026-05-31 21:11:39 [main] INFO  c.i.assessment.AssessmentApplication - Started AssessmentApplication in 3.599 seconds (process running for 3.865)
+2026-05-31 21:28:41 [tomcat-handler-0] DEBUG c.i.a.filter.VerificationIdFilter - Incoming request [GET /actuator/health] verificationId=[c76b24ee-e8cd-4006-a6af-422849b7e7e6]
+2026-05-31 21:31:47 [main] INFO  c.i.assessment.AssessmentApplication - Starting AssessmentApplication v1.0.0 using Java 21.0.11 with PID 1 (/app/app.jar started by root in /app)
+2026-05-31 21:31:47 [main] DEBUG c.i.assessment.AssessmentApplication - Running with Spring Boot v3.5.14, Spring v6.2.18
+2026-05-31 21:31:47 [main] INFO  c.i.assessment.AssessmentApplication - The following 1 profile is active: "docker"
+2026-05-31 21:31:48 [main] DEBUG c.i.a.filter.VerificationIdFilter - Filter 'verificationIdFilter' configured for use
+2026-05-31 21:31:50 [main] INFO  c.i.assessment.AssessmentApplication - Started AssessmentApplication in 3.587 seconds (process running for 3.814)
+2026-05-31 21:31:57 [tomcat-handler-0] DEBUG c.i.a.filter.VerificationIdFilter - Incoming request [GET /actuator/health] verificationId=[2aa783d7-51fc-4530-a3b8-6bd0ec5227bd]
+2026-05-31 21:31:57 [tomcat-handler-1] DEBUG c.i.a.filter.VerificationIdFilter - Incoming request [GET /favicon.ico] verificationId=[670f2aa8-f143-4da2-857a-dbc7cee7ae93]
+2026-05-31 21:31:57 [tomcat-handler-1] ERROR c.i.a.e.GlobalExceptionHandler - An unexpected error occurred: No static resource favicon.ico.
+org.springframework.web.servlet.resource.NoResourceFoundException: No static resource favicon.ico.
+	at org.springframework.web.servlet.resource.ResourceHttpRequestHandler.handleRequest(ResourceHttpRequestHandler.java:584)
+	at org.springframework.web.servlet.mvc.HttpRequestHandlerAdapter.handle(HttpRequestHandlerAdapter.java:52)
+	at org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:1089)
+	at org.springframework.web.servlet.DispatcherServlet.doService(DispatcherServlet.java:979)
+	at org.springframework.web.servlet.FrameworkServlet.processRequest(FrameworkServlet.java:1014)
+	at org.springframework.web.servlet.FrameworkServlet.doGet(FrameworkServlet.java:903)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:564)
+	at org.springframework.web.servlet.FrameworkServlet.service(FrameworkServlet.java:885)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:658)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:193)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:138)
+	at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:51)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:162)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:138)
+	at com.incode.assessment.filter.VerificationIdFilter.doFilterInternal(VerificationIdFilter.java:50)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:162)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:138)
+	at org.springframework.web.filter.RequestContextFilter.doFilterInternal(RequestContextFilter.java:100)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:162)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:138)
+	at org.springframework.web.filter.FormContentFilter.doFilterInternal(FormContentFilter.java:93)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:162)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:138)
+	at org.springframework.web.filter.ServerHttpObservationFilter.doFilterInternal(ServerHttpObservationFilter.java:110)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:162)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:138)
+	at org.springframework.web.filter.CharacterEncodingFilter.doFilterInternal(CharacterEncodingFilter.java:201)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:162)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:138)
+	at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:165)
+	at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:88)
+	at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:492)
+	at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:113)
+	at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:83)
+	at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:72)
+	at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:342)
+	at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:399)
+	at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63)
+	at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:903)
+	at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1797)
+	at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52)
+	at java.base/java.lang.VirtualThread.run(Unknown Source)
+2026-05-31 21:32:02 [tomcat-handler-2] DEBUG c.i.a.filter.VerificationIdFilter - Incoming request [GET /swagger-ui/index.html] verificationId=[c337c1da-84ab-4224-a645-3ee74a6352b7]
+2026-05-31 21:32:02 [tomcat-handler-3] DEBUG c.i.a.filter.VerificationIdFilter - Incoming request [GET /swagger-ui/swagger-ui.css] verificationId=[b734331b-2a5e-47af-8269-65902351bef3]
+2026-05-31 21:32:02 [tomcat-handler-4] DEBUG c.i.a.filter.VerificationIdFilter - Incoming request [GET /swagger-ui/swagger-ui-standalone-preset.js] verificationId=[0e8ac023-2149-4615-85cc-96c43bbbdb8a]
+2026-05-31 21:32:02 [tomcat-handler-5] DEBUG c.i.a.filter.VerificationIdFilter - Incoming request [GET /swagger-ui/swagger-initializer.js] verificationId=[ca12222b-30ca-400d-9aa8-a42e963e4439]
+2026-05-31 21:32:02 [tomcat-handler-6] DEBUG c.i.a.filter.VerificationIdFilter - Incoming request [GET /swagger-ui/index.css] verificationId=[de461cfa-811e-4829-b5ff-fd6363a55c71]
+2026-05-31 21:32:02 [tomcat-handler-7] DEBUG c.i.a.filter.VerificationIdFilter - Incoming request [GET /swagger-ui/swagger-ui-bundle.js] verificationId=[f4ffbd2c-b067-4f12-9db7-329fef7f07dd]
+2026-05-31 21:32:02 [tomcat-handler-8] DEBUG c.i.a.filter.VerificationIdFilter - Incoming request [GET /api-docs/swagger-config] verificationId=[103e30e1-3547-49c6-a7b2-0478c7e9b6b1]
+2026-05-31 21:32:02 [tomcat-handler-9] DEBUG c.i.a.filter.VerificationIdFilter - Incoming request [GET /swagger-ui/favicon-32x32.png] verificationId=[9baec0b4-8e26-4cf0-96cb-4f726ed2906d]
+2026-05-31 21:32:02 [tomcat-handler-10] DEBUG c.i.a.filter.VerificationIdFilter - Incoming request [GET /api-docs] verificationId=[b9786ec9-4f92-4933-a11d-121a7b178702]
+2026-05-31 21:43:13 [main] INFO  c.i.assessment.AssessmentApplication - Starting AssessmentApplication v1.0.0 using Java 21.0.11 with PID 1 (/app/app.jar started by root in /app)
+2026-05-31 21:43:13 [main] DEBUG c.i.assessment.AssessmentApplication - Running with Spring Boot v3.5.14, Spring v6.2.18
+2026-05-31 21:43:13 [main] INFO  c.i.assessment.AssessmentApplication - The following 1 profile is active: "docker"
+2026-05-31 21:43:13 [main] DEBUG c.i.a.filter.VerificationIdFilter - Filter 'verificationIdFilter' configured for use
+2026-05-31 21:43:16 [main] INFO  c.i.assessment.AssessmentApplication - Started AssessmentApplication in 3.43 seconds (process running for 3.645)
+2026-05-31 21:45:28 [tomcat-handler-0] DEBUG c.i.a.filter.VerificationIdFilter - Incoming request [GET /actuator/health] verificationId=[4d815c16-05a4-4151-89fa-2dfa358691e3]
+2026-05-31 21:45:29 [tomcat-handler-1] DEBUG c.i.a.filter.VerificationIdFilter - Incoming request [GET /favicon.ico] verificationId=[f1b47498-6bf4-45d7-851e-76d08239cf0d]
+2026-05-31 21:45:29 [tomcat-handler-1] ERROR c.i.a.e.GlobalExceptionHandler - An unexpected error occurred: No static resource favicon.ico.
+org.springframework.web.servlet.resource.NoResourceFoundException: No static resource favicon.ico.
+	at org.springframework.web.servlet.resource.ResourceHttpRequestHandler.handleRequest(ResourceHttpRequestHandler.java:584)
+	at org.springframework.web.servlet.mvc.HttpRequestHandlerAdapter.handle(HttpRequestHandlerAdapter.java:52)
+	at org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:1089)
+	at org.springframework.web.servlet.DispatcherServlet.doService(DispatcherServlet.java:979)
+	at org.springframework.web.servlet.FrameworkServlet.processRequest(FrameworkServlet.java:1014)
+	at org.springframework.web.servlet.FrameworkServlet.doGet(FrameworkServlet.java:903)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:564)
+	at org.springframework.web.servlet.FrameworkServlet.service(FrameworkServlet.java:885)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:658)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:193)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:138)
+	at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:51)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:162)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:138)
+	at com.incode.assessment.filter.VerificationIdFilter.doFilterInternal(VerificationIdFilter.java:50)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:162)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:138)
+	at org.springframework.web.filter.RequestContextFilter.doFilterInternal(RequestContextFilter.java:100)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:162)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:138)
+	at org.springframework.web.filter.FormContentFilter.doFilterInternal(FormContentFilter.java:93)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:162)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:138)
+	at org.springframework.web.filter.ServerHttpObservationFilter.doFilterInternal(ServerHttpObservationFilter.java:110)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:162)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:138)
+	at org.springframework.web.filter.CharacterEncodingFilter.doFilterInternal(CharacterEncodingFilter.java:201)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:162)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:138)
+	at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:165)
+	at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:88)
+	at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:492)
+	at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:113)
+	at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:83)
+	at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:72)
+	at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:342)
+	at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:399)
+	at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63)
+	at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:903)
+	at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1797)
+	at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52)
+	at java.base/java.lang.VirtualThread.run(Unknown Source)
+2026-05-31 21:46:02 [tomcat-handler-2] DEBUG c.i.a.filter.VerificationIdFilter - Incoming request [GET /actuator/health] verificationId=[b0bc25a7-6776-4af2-9eb5-430bbdb34382]
+2026-05-31 21:46:05 [tomcat-handler-4] DEBUG c.i.a.filter.VerificationIdFilter - Incoming request [GET /api/v1/health] verificationId=[d1b7a5ee-feee-4971-a8b9-da72e46fddaa]
+2026-05-31 21:46:16 [tomcat-handler-5] DEBUG c.i.a.filter.VerificationIdFilter - Incoming request [GET /api/v1/free-third-party] verificationId=[ee2dbf94-4adf-453b-98b5-61a4b1b16d30]
+2026-05-31 21:46:16 [tomcat-handler-5] INFO  c.i.a.c.s.FreeCompanySearchController - Searching free companies query=[20]
+2026-05-31 21:46:16 [tomcat-handler-5] INFO  c.i.a.s.impl.CompanyFreeServiceImpl - Searching free companies
+2026-05-31 21:46:16 [tomcat-handler-5] ERROR c.i.a.s.impl.RedisCacheServiceImpl - Error processing cache value for cache name: companies, cache key: FREE:20, error: Could not resolve subtype of [simple type, class com.incode.assessment.dto.CompanyFreeDto]: missing type id property '_type'
+ at [Source: REDACTED (`StreamReadFeature.INCLUDE_SOURCE_IN_LOCATION` disabled); line: 1, column: 141] (through reference chain: java.util.ArrayList[0])
+2026-05-31 21:46:16 [tomcat-handler-5] INFO  c.i.a.s.impl.RedisCacheServiceImpl - Cache miss for cache name: companies, cache key: FREE:20
+2026-05-31 21:46:16 [tomcat-handler-5] INFO  c.i.a.s.impl.RedisCacheServiceImpl - Cached value for cache name: companies, cache key: FREE:20
+2026-05-31 21:46:16 [tomcat-handler-5] INFO  c.i.a.s.impl.CompanyFreeServiceImpl - Found 19 free companies
+2026-05-31 21:46:22 [tomcat-handler-6] DEBUG c.i.a.filter.VerificationIdFilter - Incoming request [GET /api/v1/premium-third-party] verificationId=[cdd5048a-fbc8-41da-bf59-6567c8e469ee]
+2026-05-31 21:46:22 [tomcat-handler-6] INFO  c.i.a.c.s.PremiumCompanySearchController - Searching premium companies query=[25]
+2026-05-31 21:46:22 [tomcat-handler-6] INFO  c.i.a.s.i.CompanyPremiumServiceImpl - Searching premium companies
+2026-05-31 21:46:22 [tomcat-handler-6] ERROR c.i.a.s.impl.RedisCacheServiceImpl - Error processing cache value for cache name: companies, cache key: PREMIUM:25, error: Could not resolve subtype of [simple type, class com.incode.assessment.dto.CompanyPremiumDto]: missing type id property '_type'
+ at [Source: REDACTED (`StreamReadFeature.INCLUDE_SOURCE_IN_LOCATION` disabled); line: 1, column: 173] (through reference chain: java.util.ArrayList[0])
+2026-05-31 21:46:22 [tomcat-handler-6] INFO  c.i.a.s.impl.RedisCacheServiceImpl - Cache miss for cache name: companies, cache key: PREMIUM:25
+2026-05-31 21:46:22 [tomcat-handler-6] INFO  c.i.a.s.impl.RedisCacheServiceImpl - Cached value for cache name: companies, cache key: PREMIUM:25
+2026-05-31 21:46:22 [tomcat-handler-6] INFO  c.i.a.s.i.CompanyPremiumServiceImpl - Found 2 premium companies
+2026-05-31 21:46:26 [tomcat-handler-7] DEBUG c.i.a.filter.VerificationIdFilter - Incoming request [GET /api/v1/backend-service] verificationId=[240ec47f-a6c6-43ed-754a-2439739e5b28]
+2026-05-31 21:46:26 [tomcat-handler-7] ERROR c.i.a.e.GlobalExceptionHandler - Verification Id 240ec47f-a6c6-43ed-754a-2439739e5b28 already exists
+2026-05-31 21:46:32 [tomcat-handler-8] DEBUG c.i.a.filter.VerificationIdFilter - Incoming request [GET /api/v1/backend-service] verificationId=[240ec43f-a6c6-43ed-754a-2439739e5b28]
+2026-05-31 21:46:32 [tomcat-handler-8] INFO  c.i.a.s.impl.RedisCacheServiceImpl - Cache hit for cache name: backend, cache key: BACKEND:20
+2026-05-31 21:46:32 [tomcat-handler-8] INFO  c.i.a.s.i.BackendCompanySearchServiceImpl - Backend cache hit key=[BACKEND:20]
+2026-05-31 22:12:44 [tomcat-handler-11] DEBUG c.i.a.filter.VerificationIdFilter - Incoming request [GET /api/v1/retrieve] verificationId=[algo]
+2026-05-31 22:12:44 [tomcat-handler-11] ERROR c.i.a.e.GlobalExceptionHandler - An unexpected error occurred: No static resource api/v1/retrieve.
+org.springframework.web.servlet.resource.NoResourceFoundException: No static resource api/v1/retrieve.
+	at org.springframework.web.servlet.resource.ResourceHttpRequestHandler.handleRequest(ResourceHttpRequestHandler.java:584)
+	at org.springframework.web.servlet.mvc.HttpRequestHandlerAdapter.handle(HttpRequestHandlerAdapter.java:52)
+	at org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:1089)
+	at org.springframework.web.servlet.DispatcherServlet.doService(DispatcherServlet.java:979)
+	at org.springframework.web.servlet.FrameworkServlet.processRequest(FrameworkServlet.java:1014)
+	at org.springframework.web.servlet.FrameworkServlet.doGet(FrameworkServlet.java:903)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:564)
+	at org.springframework.web.servlet.FrameworkServlet.service(FrameworkServlet.java:885)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:658)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:193)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:138)
+	at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:51)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:162)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:138)
+	at com.incode.assessment.filter.VerificationIdFilter.doFilterInternal(VerificationIdFilter.java:50)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:162)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:138)
+	at org.springframework.web.filter.RequestContextFilter.doFilterInternal(RequestContextFilter.java:100)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:162)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:138)
+	at org.springframework.web.filter.FormContentFilter.doFilterInternal(FormContentFilter.java:93)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:162)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:138)
+	at org.springframework.web.filter.ServerHttpObservationFilter.doFilterInternal(ServerHttpObservationFilter.java:110)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:162)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:138)
+	at org.springframework.web.filter.CharacterEncodingFilter.doFilterInternal(CharacterEncodingFilter.java:201)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:162)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:138)
+	at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:165)
+	at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:88)
+	at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:492)
+	at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:113)
+	at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:83)
+	at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:72)
+	at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:342)
+	at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:399)
+	at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63)
+	at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:903)
+	at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1797)
+	at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52)
+	at java.base/java.lang.VirtualThread.run(Unknown Source)

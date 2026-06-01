@@ -1,0 +1,33 @@
+spring:
+
+  datasource:
+    url: jdbc:mysql://localhost:3306/backend_assignment
+    username: backend_user
+    password: backend_pass
+
+  data:
+
+    mongodb:
+      uri: mongodb://localhost:27017/backend_assignment
+
+    redis:
+      host: localhost
+      port: 6379
+      timeout: 2s
+
+server:
+    port: 8080
+
+client:
+  base-url: http://localhost:8080/api/v1
+  free:
+    companies-path: /free-third-party
+  premium:
+    companies-path: /premium-third-party
+
+logging:
+  level:
+    root: INFO
+    com.inlinecode.assessment: DEBUG
+    org.springframework: INFO
+    org.hibernate.SQL: WARN

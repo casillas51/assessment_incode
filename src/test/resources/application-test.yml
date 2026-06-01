@@ -1,0 +1,20 @@
+spring:
+  flyway:
+    enabled: true
+
+  jpa:
+    hibernate:
+      ddl-auto: validate
+
+  cache:
+    type: redis
+
+simulation:
+  enabled: false
+
+client:
+  base-url: http://localhost:8080/api/v1
+  free:
+    companies-path: /free-third-party
+  premium:
+    companies-path: /premium-third-party

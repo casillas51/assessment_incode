@@ -1,0 +1,36 @@
+spring:
+
+  jpa:
+    show-sql: false
+
+  datasource:
+    url: ${SPRING_DATASOURCE_URL}
+    username: ${SPRING_DATASOURCE_USERNAME}
+    password: ${SPRING_DATASOURCE_PASSWORD}
+
+  data:
+
+    mongodb:
+      uri: ${SPRING_DATA_MONGODB_URI}
+
+    redis:
+      host: ${SPRING_DATA_REDIS_HOST}
+      port: ${SPRING_DATA_REDIS_PORT}
+
+server:
+  port: 8080
+  address: 0.0.0.0
+
+client:
+  base-url: http://backend-assignment-app:8080/api/v1
+  free:
+    companies-path: /free-third-party
+  premium:
+    companies-path: /premium-third-party
+
+logging:
+  level:
+    root: INFO
+    com.inlinecode.assessment: INFO
+    org.springframework: INFO
+    org.hibernate.SQL: WARN

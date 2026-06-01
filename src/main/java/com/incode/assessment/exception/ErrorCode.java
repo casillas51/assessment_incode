@@ -1,0 +1,20 @@
+package com.incode.assessment.exception;
+
+public enum ErrorCode {
+
+    COMPANY_NOT_FOUND,
+
+    COMPANY_PAYLOAD_NOT_FOUND,
+
+    VERIFICATION_ID_NOT_FOUND,
+
+    VERIFICATION_ID_ALREADY_EXISTS,
+
+    INVALID_REQUEST,
+
+    VALIDATION_ERROR,
+
+    SERVICE_UNAVAILABLE,
+
+    INTERNAL_SERVER_ERROR
+}
